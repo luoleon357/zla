@@ -1,0 +1,1 @@
+import{W as e,pt as t}from"./index-DRwe451U.js";function n(n){let r=t();r&&e(r.proxy,n)}var r=0;function i(){let{name:e=`unknown`}=t()?.type||{};return`${e}-${++r}`}export{n,i as t};

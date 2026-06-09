@@ -1,0 +1,1 @@
+import{pt as e}from"./index-DRwe451U.js";var t=()=>{let{scopeId:t}=e()?.vnode||{};return t?{[t]:``}:null};export{t};
